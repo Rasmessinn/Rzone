@@ -14,8 +14,8 @@ em tempo real — tudo passando por um servidor central próprio.
 
 | Versão | Data | Executável | Tamanho | Notas |
 |--------|------|-----------|---------|-------|
-| **3.2.9** *(mais recente)* | 07/12/2026 | [RZone-3.2.9.exe](https://github.com/Rasmessinn/MessinR/raw/main/downloads/RZone-3.2.9.exe) | ~105 MB | Novo painel de opções ao compartilhar (fonte, resolução, FPS, bitrate, codificador e escolha do áudio) |
-| 3.2.8 | 07/12/2026 | [RZone-3.2.8.exe](https://github.com/Rasmessinn/MessinR/raw/main/downloads/RZone-3.2.8.exe) | ~105 MB | Nova lógica de upload/congestionamento + correções de UI (lightbox, stylesheets, emoji, autocomplete) |
+| **3.2.11** *(mais recente)* | 08/12/2026 | [RZone-3.2.11.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.2.11.exe) | ~105 MB | Botão "Exportar diagnóstico" (JSON com bitrate, fila, FPS, encoder) + painel de opções ao compartilhar |
+| 3.2.8 | 07/12/2026 | [RZone-3.2.8.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.2.8.exe) | ~105 MB | Nova lógica de upload/congestionamento + correções de UI |
 
 > Sempre pegue a versão **mais alta** — elas são acumulativas.
 
