@@ -14,8 +14,8 @@ em tempo real — tudo passando por um servidor central próprio.
 
 | Versão | Data | Executável | Tamanho | Notas |
 |--------|------|-----------|---------|-------|
-| **3.2.11** *(mais recente)* | 08/12/2026 | [RZone-3.2.11.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.2.11.exe) | ~105 MB | Botão "Exportar diagnóstico" (JSON com bitrate, fila, FPS, encoder) + painel de opções ao compartilhar |
-| 3.2.8 | 07/12/2026 | [RZone-3.2.8.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.2.8.exe) | ~105 MB | Nova lógica de upload/congestionamento + correções de UI |
+| **3.3.0** *(mais recente)* | 13/12/2026 | [RZone-3.3.0.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.3.0.exe) | ~105 MB | Reforma visual completa: paleta mais profunda, cards com borda, botões com gradiente e estilo "ghost", composer arredondado, menus/tooltips/scrollbars polidos |
+| 3.2.11 | 08/12/2026 | [RZone-3.2.11.exe](https://github.com/Rasmessinn/Rzone/raw/main/downloads/RZone-3.2.11.exe) | ~105 MB | Botão "Exportar diagnóstico" + painel de opções ao compartilhar |
 
 > Sempre pegue a versão **mais alta** — elas são acumulativas.
 
